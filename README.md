@@ -106,6 +106,4 @@ The project follows a modular architecture:
 
 Contributions are welcome! Please ensure your code follows the existing style and includes appropriate documentation.
 
-## License
 
-[Add your license information here]
